@@ -5,7 +5,7 @@ This bundle contains the report and all code for the four tasks.
 ## Contents
 
 ```
-Report.pdf            The full written report (all four tasks).
+Report.pdf                 The full written report (all four tasks).
 README.md                  This file.
 code/
   common_data.py           Shared loader for the UCI Bank Marketing dataset.
